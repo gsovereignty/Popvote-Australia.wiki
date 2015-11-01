@@ -4,5 +4,4 @@ Popvote is a direct democracy platform which allows citizens to vote on issues a
 
 On this Wiki you can:
 * Learn how to create feature requests and report bugs,
-* Learn how to submit patches,
-* Discuss any Popvote related issues.
+* Learn how to submit patches.
