@@ -1,4 +1,4 @@
-The Collective Code Construction Contract (C4) is an evolution of the github.com [Fork # Pull Model](http://help.github.com/send-pull-requests/) , aimed at providing an optimal collaboration model for free software projects. This is a Popvote specific version of [revision 1 of the C4 specification](http://rfc.zeromq.org/spec:22).
+The Collective Code Construction Contract (C4) is an evolution of the github.com [Fork / Pull Model](http://help.github.com/send-pull-requests/) , aimed at providing an optimal collaboration model for free software projects. This is a Popvote specific version of [revision 1 of the C4 specification](http://rfc.zeromq.org/spec:22).
 
 * Name: Popvote C4.1
 * Editor: Gareth Hayes <gareth.hayes@gmail.com>
